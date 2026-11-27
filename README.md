@@ -2,6 +2,14 @@
 
 Jupyter Notebook (Python)を用いて，宇宙軌道力学に関する実践的な内容をノートブックをまとめています．航空宇宙工学を専攻する学部生を対象としています．
 
+## 2026年12月2日 会津大学講義用（英語・Python 3）
+
+[講義用Colab演習一覧](notebooks/aizu2026/README.md)に、既存コードを活用したホーマン遷移、軌道伝播、STM・軌道修正、およびDP経路問題の4本を用意しました。現行スライドの初期条件と数値に揃えており、各ノートからGoogle Colabで開けます。
+
+この講義用フォルダはPython 3 / CPUで動作し、以下の旧PyKEP向けrequirementsは不要です。[講義スライド・アウトライン](https://github.com/naoyaozaki/astrodynamics_lecture_textbook)も参照してください。
+
+## 従来のノートブック
+
 Google Colab上で動作するJupyter Notebookは，以下のバッジをクリックすることで利用できる：
 
 | 内容 | ノートブック | Google Colab | 
