@@ -3,7 +3,7 @@
   "embedded": {
     "geo": {
       "part": 1,
-      "slide": 72,
+      "slide": 75,
       "before": "C: combined GEO insertion \u2014 \u0394V 4.148 km/s \u00b7 remaining mass 533.4 kg",
       "after": "A: plane change in LEO \u2014 \u0394V 7.486 km/s \u00b7 remaining mass 184.1 kg",
       "changed": true,
@@ -12,7 +12,7 @@
     },
     "midcourse": {
       "part": 2,
-      "slide": 62,
+      "slide": 59,
       "before": "Correction at 6 h \u2014 \u0394V 4.550 m/s \u00b7 verified miss 9.362e-06 km \u00b7 within budget: true",
       "after": "Correction at 96 h \u2014 \u0394V 49.136 m/s \u00b7 verified miss 1.075e-08 km \u00b7 within budget: false",
       "changed": true,

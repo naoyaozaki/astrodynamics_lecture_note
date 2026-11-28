@@ -4,17 +4,17 @@ English Python companions for the three-part astrodynamics lecture on 2 December
 
 | Notebook | Exercise | Lecture connection | Launch |
 |---|---|---|---|
-| 01 | Rocket equation and Hohmann transfer | Part 1: 19, 54–57 (optional 65–71) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/01_hohmann.ipynb) |
-| 02 | Orbit propagation and perturbations | Part 2: 10–19 (optional 60) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/02_propagation.ipynb) |
-| 03 | STM and trajectory correction | Part 2: 35–55 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/03_stm_correction.ipynb) |
+| 01 | Rocket equation and Hohmann transfer | Part 1: 19, 57–60 (optional 68–74) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/01_hohmann.ipynb) |
+| 02 | Orbit propagation and perturbations | Part 2: 7–16 (optional 57) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/02_propagation.ipynb) |
+| 03 | STM and trajectory correction | Part 2: 32–52 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/03_stm_correction.ipynb) |
 | 04 | Dynamic programming | Part 3: 43–58 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/04_dynamic_programming.ipynb) |
 
 ## Closing mission-design exercises (B)
 
 | Part / pages | Notebook | Design decision | Time |
 |---|---|---|---|
-| 1 / 72–73 | [05: GEO insertion](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/05_geo_insertion.ipynb) | Compare low-orbit, separate apogee, and combined insertion plane changes | 8 min |
-| 2 / 61–64 | [06: Midcourse correction](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/06_midcourse_correction.ipynb) | Select the latest tested opportunity within a 20 m/s budget and 1 km miss tolerance | 12 min |
+| 1 / 75–76 | [05: GEO insertion](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/05_geo_insertion.ipynb) | Compare low-orbit, separate apogee, and combined insertion plane changes | 8 min |
+| 2 / 58–61 | [06: Midcourse correction](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/06_midcourse_correction.ipynb) | Select the latest tested opportunity within a 20 m/s budget and 1 km miss tolerance | 12 min |
 | 3 / 73–74 | [07: Orbit tour](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/07_orbit_tour.ipynb) | Compare a proposed order, greedy choices and the globally minimum-ΔV DP route | 10 min |
 
 Predict first, compute, inspect the trajectory, and justify the selected design. Optional extensions are outside the timed task. These self-contained notebooks use NumPy, SciPy and pandas; prepared CairoMakie images and WGLMakie viewers are bundled, so no Julia setup is needed for the basic comparison. If changed results differ from the prepared cases, the old viewer is hidden; use the optional Julia export for the new JSON.

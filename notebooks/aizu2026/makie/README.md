@@ -56,4 +56,4 @@ References: [WGLMakie export and recorded states](https://docs.makie.org/stable/
 
 ## Closing mission-design viewers
 
-The current closing slides embed `geo.html` (Part 1, 72), `midcourse.html` (Part 2, 62), and `tour.html` (Part 3, 73). These extend the original analytical, STM and DP examples. See [models, default answers, rebuilding and validation](missions/README.md).
+The current closing slides embed `geo.html` (Part 1, 75), `midcourse.html` (Part 2, 59), and `tour.html` (Part 3, 73). These extend the original analytical, STM and DP examples. See [models, default answers, rebuilding and validation](missions/README.md).
