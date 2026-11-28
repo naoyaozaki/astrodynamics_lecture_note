@@ -1,13 +1,25 @@
-# Aizu 2026: programming exercises
+# Programming exercises in Google Colab
 
 English Python companions for the three-part astrodynamics lecture on 2 December 2026.
 
 | Notebook | Exercise | Lecture connection | Launch |
 |---|---|---|---|
-| 01 | Rocket equation and Hohmann transfer | Part 1: 19, 54–57; final exercise 73 (optional 65–71) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/01_hohmann.ipynb) |
-| 02 | Orbit propagation and perturbations | Part 2: 10–19; final exercise 62 (optional 60) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/02_propagation.ipynb) |
-| 03 | STM and trajectory correction | Part 2: 35–55; final exercise 64 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/03_stm_correction.ipynb) |
-| 04 | Dynamic programming | Part 3: 43–58; final exercise 74 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/04_dynamic_programming.ipynb) |
+| 01 | Rocket equation and Hohmann transfer | Part 1: 19, 54–57 (optional 65–71) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/01_hohmann.ipynb) |
+| 02 | Orbit propagation and perturbations | Part 2: 10–19 (optional 60) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/02_propagation.ipynb) |
+| 03 | STM and trajectory correction | Part 2: 35–55 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/03_stm_correction.ipynb) |
+| 04 | Dynamic programming | Part 3: 43–58 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/04_dynamic_programming.ipynb) |
+
+## Closing mission-design exercises (B)
+
+| Part / pages | Notebook | Design decision | Time |
+|---|---|---|---|
+| 1 / 72–73 | [05: GEO insertion](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/05_geo_insertion.ipynb) | Compare low-orbit, separate apogee, and combined insertion plane changes | 8 min |
+| 2 / 61–64 | [06: Midcourse correction](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/06_midcourse_correction.ipynb) | Select the latest tested opportunity within a 20 m/s budget and 1 km miss tolerance | 12 min |
+| 3 / 73–74 | [07: Orbit tour](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/07_orbit_tour.ipynb) | Compare a proposed order, greedy choices and the globally minimum-ΔV DP route | 10 min |
+
+Predict first, compute, inspect the trajectory, and justify the selected design. Optional extensions are outside the timed task. These self-contained notebooks use NumPy, SciPy and pandas; prepared CairoMakie images and WGLMakie viewers are bundled, so no Julia setup is needed for the basic comparison. If changed results differ from the prepared cases, the old viewer is hidden; use the optional Julia export for the new JSON.
+
+The lunar-distance model excludes lunar gravity and capture. The tour visits circular orbits, not phased satellites; waiting and service times are excluded. [Model, result and validation details](makie/missions/README.md).
 
 ## Run in Google Colab
 
@@ -61,8 +73,8 @@ The worksheets use a 1e-3 km terminal-position tolerance for the default correct
 
 [Lecture repository](https://github.com/naoyaozaki/astrodynamics_lecture_textbook) · [Official Colab guidance](https://research.google.com/colaboratory/faq.html)
 
-## Makie HTML visualization
+[Notebook source and saved outputs](https://github.com/naoyaozaki/astrodynamics_lecture_note/tree/main/notebooks/aizu2026)
 
-Each notebook now ends with a JSON export of the current results and an optional Makie export cell. Set `RUN_MAKIE_EXPORT = True` to generate WGLMakie HTML and CairoMakie PNG/PDF. The first Julia setup can take several minutes, so it is disabled during a normal **Run all**. The source and pinned environment are included in the notebook.
+## Interactive result visualization
 
-[Ready-made interactive viewers](https://github.com/naoyaozaki/astrodynamics_lecture_textbook/tree/main/interactive) · [Local regeneration and Colab instructions](makie/README.md). The 33 default code cells, local Julia rendering, and offline HTML interactions were checked; hosted Colab installation and iframe preview have not been tested.
+The lecture HTML embeds WGLMakie viewers, with CairoMakie images in PDF. Each notebook ends with a JSON export cell and an optional Julia/Makie HTML export cell (`RUN_MAKIE_EXPORT = True`). Initial Julia setup takes several minutes, so use the ready-made viewers during the timed exercise. [Usage and validation details](makie/README.md). Hosted Colab installation and preview remain unverified.

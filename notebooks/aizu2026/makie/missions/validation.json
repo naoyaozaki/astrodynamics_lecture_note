@@ -1,0 +1,87 @@
+{
+  "browser": "Chrome, offline, isolated single-file lecture HTML",
+  "embedded": {
+    "geo": {
+      "part": 1,
+      "slide": 72,
+      "before": "C: combined GEO insertion \u2014 \u0394V 4.148 km/s \u00b7 remaining mass 533.4 kg",
+      "after": "A: plane change in LEO \u2014 \u0394V 7.486 km/s \u00b7 remaining mass 184.1 kg",
+      "changed": true,
+      "errors": [],
+      "canvas_changed": true
+    },
+    "midcourse": {
+      "part": 2,
+      "slide": 62,
+      "before": "Correction at 6 h \u2014 \u0394V 4.550 m/s \u00b7 verified miss 9.362e-06 km \u00b7 within budget: true",
+      "after": "Correction at 96 h \u2014 \u0394V 49.136 m/s \u00b7 verified miss 1.075e-08 km \u00b7 within budget: false",
+      "changed": true,
+      "errors": [],
+      "canvas_changed": true
+    },
+    "tour": {
+      "part": 3,
+      "slide": 73,
+      "before": "Rank 1: S \u2192 A \u2192 B \u2192 C \u2192 D \u2192 G \u2014 \u0394V 5.585 km/s \u00b7 flight 24.96 h",
+      "after": "Rank 24: S \u2192 C \u2192 A \u2192 D \u2192 B \u2192 G \u2014 \u0394V 12.909 km/s \u00b7 flight 22.93 h",
+      "changed": true,
+      "errors": [],
+      "canvas_changed": true
+    }
+  },
+  "notebooks": {
+    "05_geo_insertion.ipynb": 7,
+    "06_midcourse_correction.ipynb": 7,
+    "07_orbit_tour.ipynb": 6
+  },
+  "variants": {
+    "geo": {
+      "zero_inclination_equal": true
+    },
+    "midcourse": [
+      {
+        "hour": 6.0,
+        "dv": 9.096055655310916,
+        "error": 9.337001326895142e-06,
+        "feasible": true
+      },
+      {
+        "hour": 24.0,
+        "dv": 16.833796653674998,
+        "error": 6.590335092846044e-07,
+        "feasible": true
+      },
+      {
+        "hour": 48.0,
+        "dv": 27.77662566558535,
+        "error": 7.192352546291405e-09,
+        "feasible": false
+      },
+      {
+        "hour": 72.0,
+        "dv": 46.257246836999364,
+        "error": 9.196086857736301e-06,
+        "feasible": false
+      },
+      {
+        "hour": 96.0,
+        "dv": 97.92529725621317,
+        "error": 1.2879334447942934e-07,
+        "feasible": false
+      }
+    ],
+    "tour": {
+      "route": [
+        "S",
+        "A",
+        "B",
+        "C",
+        "D",
+        "G"
+      ],
+      "dv": 5.53666624354892,
+      "enumeration_agrees": true
+    }
+  },
+  "hosted_colab_tested": false
+}

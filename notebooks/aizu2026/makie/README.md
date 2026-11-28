@@ -4,7 +4,7 @@ These viewers use actual outputs of the Aizu classroom notebooks. **WGLMakie + B
 
 ## View
 
-Download an HTML file and open it in Chrome or Edge. Images, JavaScript, plot data, and recorded slider states are embedded in the file. No Julia server, Colab connection, or separate asset folder is needed to use the exported viewer. The four viewers are also embedded in the lecture HTML, immediately before their closing exercises. PDF slides show the corresponding CairoMakie image.
+Download an HTML file and open it in Chrome or Edge. Images, JavaScript, plot data, and recorded slider states are embedded in the file. No Julia server, Colab connection, or separate asset folder is needed to use the exported viewer. The closing lecture exercises now embed the three mission-design viewers below; the four original viewers remain available as foundational examples. PDF slides show the corresponding CairoMakie image.
 
 | Viewer | Control | Meaning |
 |---|---|---|
@@ -54,4 +54,6 @@ The classroom computations, JSON export, Julia renderer, CairoMakie images, and 
 
 References: [WGLMakie export and recorded states](https://docs.makie.org/stable/explanations/backends/wglmakie), [JuliaPkg Python interface](https://github.com/JuliaPy/pyjuliapkg).
 
-[Prebuilt viewers in the lecture repository](https://github.com/naoyaozaki/astrodynamics_lecture_textbook/tree/main/interactive).
+## Closing mission-design viewers
+
+The current closing slides embed `geo.html` (Part 1, 72), `midcourse.html` (Part 2, 62), and `tour.html` (Part 3, 73). These extend the original analytical, STM and DP examples. See [models, default answers, rebuilding and validation](missions/README.md).
