@@ -4,10 +4,10 @@ English Python companions for the three-part astrodynamics lecture on 2 December
 
 | Notebook | Exercise | Lecture connection | Launch |
 |---|---|---|---|
-| 01 | Rocket equation and Hohmann transfer | Part 1: 19, 52–55; final exercise 71 (optional 63–69) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/01_hohmann.ipynb) |
-| 02 | Orbit propagation and perturbations | Part 2: 10–17; final exercise 56 (optional 54) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/02_propagation.ipynb) |
-| 03 | STM and trajectory correction | Part 2: 31–49; final exercise 58 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/03_stm_correction.ipynb) |
-| 04 | Dynamic programming | Part 3: 41–54; final exercise 70 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/04_dynamic_programming.ipynb) |
+| 01 | Rocket equation and Hohmann transfer | Part 1: 19, 54–57; final exercise 73 (optional 65–71) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/01_hohmann.ipynb) |
+| 02 | Orbit propagation and perturbations | Part 2: 10–19; final exercise 62 (optional 60) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/02_propagation.ipynb) |
+| 03 | STM and trajectory correction | Part 2: 35–55; final exercise 64 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/03_stm_correction.ipynb) |
+| 04 | Dynamic programming | Part 3: 43–58; final exercise 74 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/04_dynamic_programming.ipynb) |
 
 ## Run in Google Colab
 
@@ -39,7 +39,7 @@ Source revision: `6e40690a0d7cd5752725b811e73b95ad0ec3ee08` of `naoyaozaki/astro
 | 01 | `mars_mission_design.ipynb`, rocket equation and Hohmann/departure formulas | English instructions; Earth-orbit worked example; units, plots, and conservation checks. PyKEP/Lambert/porkchop sections are outside this exercise. |
 | 02 | `propagation.ipynb`, two-body and CR3BP equations | `solve_ivp` interface; classroom initial conditions; conservation and velocity-perturbation checks; labeled plots. |
 | 03 | `state_transition_matrix.ipynb`, variational equations and maneuver-time sensitivity | Classroom initial speed 3.0747 km/s (not exactly circular); linear solves and conditioning checks instead of determinant tests/inverses; finite differences and nonlinear correction. |
-| 04 | Existing DP graph in Part 3, slides 42–48 | New short Python implementation, with exhaustive-path validation. |
+| 04 | Existing DP graph in Part 3, slides 44–50 | New short Python implementation, with exhaustive-path validation. |
 
 The original notebooks remain available. The original `trajectory_optimization.ipynb` uses a Julia kernel and machine-specific SPICE paths; the Python classroom exercises do not rely on it. This integration does not claim that every legacy notebook is now Colab-compatible.
 
