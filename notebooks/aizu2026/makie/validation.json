@@ -1,0 +1,48 @@
+{
+  "browser": "Chrome, offline, isolated single-file lecture HTML",
+  "embedded": {
+    "hohmann": {
+      "part": 1,
+      "slide": 70,
+      "before": "Final radius 42164 km \u2014 \u0394V 3.771 km/s  \u00b7  flight 5.33 h  \u00b7  remaining mass 379.9 kg",
+      "after": "Final radius 14000 km \u2014 \u0394V 2.147 km/s  \u00b7  flight 1.49 h  \u00b7  remaining mass 686.4 kg",
+      "changed": true,
+      "errors": [],
+      "canvas_changed": true
+    },
+    "propagation": {
+      "part": 2,
+      "slide": 55,
+      "before": "Y velocity +1 m/s \u2014 Final displacement: X -55.806, Y 129.597, Z 0.000 km",
+      "after": "X velocity +1 m/s \u2014 Final displacement: X -0.333, Y 54.873, Z 0.000 km",
+      "changed": true,
+      "errors": [],
+      "canvas_changed": true
+    },
+    "correction": {
+      "part": 2,
+      "slide": 57,
+      "before": "3 corrections \u2014 Verified endpoint error 3.82813e-06 km  \u00b7  total initial \u0394V 46.262 m/s",
+      "after": "0 corrections \u2014 Verified endpoint error 1000 km  \u00b7  total initial \u0394V 0.000 m/s",
+      "changed": true,
+      "errors": [],
+      "canvas_changed": true
+    },
+    "dp": {
+      "part": 3,
+      "slide": 69,
+      "before": "B \u2192 E cost = 3 \u2014 Optimal cost 8  \u00b7  route S \u2192 B \u2192 E \u2192 G",
+      "after": "B \u2192 E cost = 1 \u2014 Optimal cost 6  \u00b7  route S \u2192 B \u2192 E \u2192 G",
+      "changed": true,
+      "errors": [],
+      "canvas_changed": true
+    }
+  },
+  "notebooks": {
+    "01_hohmann.ipynb": 8,
+    "02_propagation.ipynb": 9,
+    "03_stm_correction.ipynb": 10,
+    "04_dynamic_programming.ipynb": 6
+  },
+  "hosted_colab_tested": false
+}

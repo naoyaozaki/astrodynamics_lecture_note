@@ -4,10 +4,10 @@ English Python companions for the three-part astrodynamics lecture on 2 December
 
 | Notebook | Exercise | Lecture connection | Launch |
 |---|---|---|---|
-| 01 | Rocket equation and Hohmann transfer | Part 1: 19, 52–55; final exercise 70 (optional 63–69) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/01_hohmann.ipynb) |
-| 02 | Orbit propagation and perturbations | Part 2: 10–17; final exercise 55 (optional 54) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/02_propagation.ipynb) |
-| 03 | STM and trajectory correction | Part 2: 31–49; final exercise 56 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/03_stm_correction.ipynb) |
-| 04 | Dynamic programming | Part 3: 41–54; final exercise 69 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/04_dynamic_programming.ipynb) |
+| 01 | Rocket equation and Hohmann transfer | Part 1: 19, 52–55; final exercise 71 (optional 63–69) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/01_hohmann.ipynb) |
+| 02 | Orbit propagation and perturbations | Part 2: 10–17; final exercise 56 (optional 54) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/02_propagation.ipynb) |
+| 03 | STM and trajectory correction | Part 2: 31–49; final exercise 58 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/03_stm_correction.ipynb) |
+| 04 | Dynamic programming | Part 3: 41–54; final exercise 70 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/04_dynamic_programming.ipynb) |
 
 ## Run in Google Colab
 
@@ -60,3 +60,9 @@ All four notebooks were executed from fresh local Python 3.12 kernels; saved out
 The worksheets use a 1e-3 km terminal-position tolerance for the default correction example. Numerical last digits can vary across library versions. The original exercise values shown in the lecture are reproduced to their displayed precision, with the linearization-error table and finite-difference accuracy updated to this implementation.
 
 [Lecture repository](https://github.com/naoyaozaki/astrodynamics_lecture_textbook) · [Official Colab guidance](https://research.google.com/colaboratory/faq.html)
+
+## Makie HTML visualization
+
+Each notebook now ends with a JSON export of the current results and an optional Makie export cell. Set `RUN_MAKIE_EXPORT = True` to generate WGLMakie HTML and CairoMakie PNG/PDF. The first Julia setup can take several minutes, so it is disabled during a normal **Run all**. The source and pinned environment are included in the notebook.
+
+[Ready-made interactive viewers](https://github.com/naoyaozaki/astrodynamics_lecture_textbook/tree/main/interactive) · [Local regeneration and Colab instructions](makie/README.md). The 33 default code cells, local Julia rendering, and offline HTML interactions were checked; hosted Colab installation and iframe preview have not been tested.
