@@ -7,7 +7,8 @@
     "04_dynamic_programming.ipynb": 6,
     "05_geo_insertion.ipynb": 7,
     "06_midcourse_correction.ipynb": 7,
-    "07_orbit_tour.ipynb": 6
+    "07_orbit_tour.ipynb": 6,
+    "08_primer_vector.ipynb": 9
   },
   "hosted_colab_tested": false,
   "foundational_viewers_previous_validation": {
@@ -67,14 +68,23 @@
       "errors": [],
       "canvas_changed": true
     },
-    "tour": {
+    "primer": {
       "part": 3,
-      "slide": 73,
-      "before": "Rank 1: S \u2192 A \u2192 B \u2192 C \u2192 D \u2192 G \u2014 \u0394V 5.585 km/s \u00b7 flight 24.96 h",
-      "after": "Rank 24: S \u2192 C \u2192 A \u2192 D \u2192 B \u2192 G \u2014 \u0394V 12.909 km/s \u00b7 flight 22.93 h",
+      "slide": 75,
+      "before": "Two endpoint burns \u2014 Total \u0394V 3.136 m/s \u00b7 max sampled |p| 4.152",
+      "after": "Three burns: indirect solution \u2014 Total \u0394V 2.402 m/s \u00b7 max sampled |p| 1.000",
       "changed": true,
       "errors": [],
       "canvas_changed": true
     }
+  },
+  "historical_orbit_tour": {
+    "part": 3,
+    "slide": 73,
+    "before": "Rank 1: S \u2192 A \u2192 B \u2192 C \u2192 D \u2192 G \u2014 \u0394V 5.585 km/s \u00b7 flight 24.96 h",
+    "after": "Rank 24: S \u2192 C \u2192 A \u2192 D \u2192 B \u2192 G \u2014 \u0394V 12.909 km/s \u00b7 flight 22.93 h",
+    "changed": true,
+    "errors": [],
+    "canvas_changed": true
   }
 }

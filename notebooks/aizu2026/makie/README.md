@@ -56,4 +56,6 @@ References: [WGLMakie export and recorded states](https://docs.makie.org/stable/
 
 ## Closing mission-design viewers
 
-The current closing slides embed `geo.html` (Part 1, 75), `midcourse.html` (Part 2, 59), and `tour.html` (Part 3, 73). These extend the original analytical, STM and DP examples. See [models, default answers, rebuilding and validation](missions/README.md).
+The current closing slides embed `geo.html` (Part 1, 75), `midcourse.html` (Part 2, 59), and `primer.html` (Part 3, 75). These extend the original analytical, STM and DP examples. See [models, default answers, rebuilding and validation](missions/README.md).
+
+The current Part 3 closing viewer is primer-vector rendezvous. [Indirect-method model and verification](primer/README.md). The orbit-tour viewer remains available as an optional example.

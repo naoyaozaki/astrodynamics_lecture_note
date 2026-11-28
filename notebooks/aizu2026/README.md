@@ -9,17 +9,17 @@ English Python companions for the three-part astrodynamics lecture on 2 December
 | 03 | STM and trajectory correction | Part 2: 32–52 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/03_stm_correction.ipynb) |
 | 04 | Dynamic programming | Part 3: 43–58 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/04_dynamic_programming.ipynb) |
 
-## Closing mission-design exercises (B)
+## Closing mission-design exercises
 
 | Part / pages | Notebook | Design decision | Time |
 |---|---|---|---|
 | 1 / 75–76 | [05: GEO insertion](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/05_geo_insertion.ipynb) | Compare low-orbit, separate apogee, and combined insertion plane changes | 8 min |
 | 2 / 58–61 | [06: Midcourse correction](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/06_midcourse_correction.ipynb) | Select the latest tested opportunity within a 20 m/s budget and 1 km miss tolerance | 12 min |
-| 3 / 73–74 | [07: Orbit tour](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/07_orbit_tour.ipynb) | Compare a proposed order, greedy choices and the globally minimum-ΔV DP route | 10 min |
+| 3 / 73–76 | [08: Primer-vector rendezvous](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/08_primer_vector.ipynb) | Solve the indirect interior-burn conditions, compare total ΔV and verify the primer history | 10 min |
 
 Predict first, compute, inspect the trajectory, and justify the selected design. Optional extensions are outside the timed task. These self-contained notebooks use NumPy, SciPy and pandas; prepared CairoMakie images and WGLMakie viewers are bundled, so no Julia setup is needed for the basic comparison. If changed results differ from the prepared cases, the old viewer is hidden; use the optional Julia export for the new JSON.
 
-The lunar-distance model excludes lunar gravity and capture. The tour visits circular orbits, not phased satellites; waiting and service times are excluded. [Model, result and validation details](makie/missions/README.md).
+The lunar-distance model excludes lunar gravity and capture. Primer-vector rendezvous uses planar linear relative motion; nonlinear repropagation is a separate model-validity check. Notebook 07 is retained as an optional orbit-tour example, not the closing assignment. [Model, result and validation details](makie/missions/README.md).
 
 ## Run in Google Colab
 
@@ -78,3 +78,7 @@ The worksheets use a 1e-3 km terminal-position tolerance for the default correct
 ## Interactive result visualization
 
 The lecture HTML embeds WGLMakie viewers, with CairoMakie images in PDF. Each notebook ends with a JSON export cell and an optional Julia/Makie HTML export cell (`RUN_MAKIE_EXPORT = True`). Initial Julia setup takes several minutes, so use the ready-made viewers during the timed exercise. [Usage and validation details](makie/README.md). Hosted Colab installation and preview remain unverified.
+
+## Primer-vector indirect implementation
+
+[Notebook 08 model, equations, default results and validation](makie/primer/README.md). The implementation solves three stationarity equations for an interior burn; it does not minimize trajectory cost with a direct optimizer. It includes a continuous primer bound and a dual lower bound for the linear problem.

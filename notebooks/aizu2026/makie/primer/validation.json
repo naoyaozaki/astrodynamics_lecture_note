@@ -1,0 +1,44 @@
+{
+  "browser": "Chrome, offline, isolated lecture HTML",
+  "embedded": {
+    "primer": {
+      "part": 3,
+      "slide": 75,
+      "before": "Two endpoint burns \u2014 Total \u0394V 3.136 m/s \u00b7 max sampled |p| 4.152",
+      "after": "Three burns: indirect solution \u2014 Total \u0394V 2.402 m/s \u00b7 max sampled |p| 1.000",
+      "changed": true,
+      "errors": [],
+      "canvas_changed": true
+    }
+  },
+  "notebooks": {
+    "08_primer_vector.ipynb": 9
+  },
+  "variants": {
+    "shorter": {
+      "J2": 2.553964367209133,
+      "J3": 2.3116581252381443,
+      "tm": 2.2239429467623784,
+      "relative_gap": 0.00021363886614207773,
+      "nonlinear_position_m": 1.3252134469827908,
+      "nonlinear_velocity_m_s": 0.0004908393778262765
+    },
+    "longer": {
+      "J2": 3.6003408050957324,
+      "J3": 2.2013819097505993,
+      "tm": 2.4373302741022354,
+      "relative_gap": 0.00016286043737830517,
+      "nonlinear_position_m": 1.8332582106081523,
+      "nonlinear_velocity_m_s": 0.00017273333956781362
+    },
+    "larger": {
+      "J2": 2.909393824899545,
+      "J3": 2.2283805854962084,
+      "tm": 2.4069949671078925,
+      "relative_gap": 0.00016134679200161244,
+      "nonlinear_position_m": 42.99908926767208,
+      "nonlinear_velocity_m_s": 0.007227968484871529
+    }
+  },
+  "hosted_colab_tested": false
+}

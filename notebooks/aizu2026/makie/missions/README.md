@@ -1,4 +1,6 @@
-# Closing mission-design exercises — option B
+# Mission-design exercises — option B
+
+**Current lecture:** Part 3 now closes with [primer-vector rendezvous](../primer/README.md), notebook 08. The orbit-tour exercise below is retained as an optional example; Parts 1 and 2 still use notebooks 05 and 06.
 
 Three self-contained English notebooks extend the original Hohmann, STM and DP examples. Each asks students to predict, calculate, inspect a trajectory and justify a design choice. The basic tasks fit the existing 8 / 12 / 10 minute closing slots; extensions are optional.
 
