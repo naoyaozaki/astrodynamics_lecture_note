@@ -4,7 +4,7 @@ English Python companions for the three-part astrodynamics lecture on 2 December
 
 | Notebook | Exercise | Lecture connection | Launch |
 |---|---|---|---|
-| 01 | Rocket equation and Hohmann transfer | Part 1: 16, 49–52 (optional 60–66) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/01_hohmann.ipynb) |
+| 01 | Rocket equation and Hohmann transfer | Part 1: 19, 52–55 (optional 63–69) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/01_hohmann.ipynb) |
 | 02 | Orbit propagation and perturbations | Part 2: 10–17 (optional 54) | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/02_propagation.ipynb) |
 | 03 | STM and trajectory correction | Part 2: 31–49 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/03_stm_correction.ipynb) |
 | 04 | Dynamic programming | Part 3: 41–54 | [Open in Colab](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/aizu2026/04_dynamic_programming.ipynb) |
