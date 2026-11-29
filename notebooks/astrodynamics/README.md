@@ -9,10 +9,11 @@ Open a notebook in Google Colab with a Python 3 / CPU runtime. Each notebook is 
 - [05_geo_insertion](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/05_geo_insertion.ipynb)
 - [06_midcourse_correction](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/06_midcourse_correction.ipynb)
 - [07_orbit_tour](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/07_orbit_tour.ipynb)
-- [08_primer_vector](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/08_primer_vector.ipynb)
 - [09_lambert](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/09_lambert.ipynb)
 - [10_gravity_assist](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/10_gravity_assist.ipynb)
 
-Closing exercises: Part 1 — 10_gravity_assist; Part 2 — 06_midcourse_correction; Part 3 — 08_primer_vector (Earth–Mars indirect shooting and primer diagnosis). Notebook 09 adds a Lambert transfer exercise. The GEO and dynamic-programming notebooks remain optional examples.
+- [11_direct_single_shooting](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/11_direct_single_shooting.ipynb)
+
+Closing exercises: Part 1 — 10_gravity_assist; Part 2 — 06_midcourse_correction; Part 3 — 11_direct_single_shooting (Earth–Mars two-burn optimization). Notebook 09 adds a Lambert transfer exercise. The GEO and dynamic-programming notebooks remain optional examples.
 
 Visualization source programs are in [demos](../../demos/README.md). Notebooks export numerical data; HTML demonstrations are separate.
