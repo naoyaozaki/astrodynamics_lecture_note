@@ -1,0 +1,18 @@
+using CairoMakie, JSON3, Printf
+D=JSON3.read(read(ARGS[1],String));out=ARGS[2];mkpath(out)
+set_theme!(Theme(font="Helvetica",fontsize=18,figure_padding=25,Axis=(xgridcolor=(:black,.12),ygridcolor=(:black,.12),xminorgridvisible=true,yminorgridvisible=true,xminorgridcolor=(:black,.05),yminorgridcolor=(:black,.05),xminorticks=IntervalsBetween(4),yminorticks=IntervalsBetween(4))))
+f=Figure(size=(1160,430));a=Axis(f[1,1],xlabel="Real part",ylabel="Imaginary part",title="Eigenvalues of A",aspect=DataAspect());b=Axis(f[1,2],xlabel="Radial x, m",ylabel="Along-track y, m",title="Oscillatory mode",aspect=DataAspect(),xticks=[-Float64(D.length_m),0.,Float64(D.length_m)]);c=Axis(f[1,3],xlabel="Elapsed reference orbits",ylabel="Along-track y, km",title="Two initial velocities")
+scatter!(a,[0.,0.,0.],[-1.,0.,1.],color="#287eac",markersize=12)
+text!(a,.12,.08,text="Zero: repeated",fontsize=15);limits!(a,-.7,1.2,-1.3,1.3)
+osc=D.cases[1];drift=D.cases[2];xy=[Point2f(x,y) for (x,y) in zip(osc.x_m,osc.y_m)]
+lines!(b,xy,color="#287eac",linewidth=2)
+scatter!(b,[Point2f(0,0)],color="#303236",markersize=10);text!(b,12,0,text="Chief",fontsize=16)
+scatter!(b,[xy[1]],color=:white,strokecolor="#287eac",strokewidth=2,markersize=10)
+k=35;v=xy[k+1]-xy[k-1];scatter!(b,[xy[k]],marker=:utriangle,rotation=atan(v[2],v[1])-pi/2,color="#287eac",markersize=12)
+limits!(b,-1.4D.length_m,1.4D.length_m,-2.3D.length_m,2.3D.length_m)
+lines!(c,Float64.(D.orbits),Float64.(osc.y_m)./1000,color="#287eac",linewidth=2,label="Oscillatory mode")
+lines!(c,Float64.(D.orbits),Float64.(drift.y_m)./1000,color="#df7855",linewidth=2,label="Zero relative velocity")
+axislegend(c,position=:lb,labelsize=14)
+Label(f[2,1:3],@sprintf("%.0f m radial offset  |  No-drift initial along-track velocity: %.4f m/s  |  Chief period: %.2f min",D.length_m,D.required_vy_mps,D.period_seconds/60),fontsize=19)
+save(joinpath(out,"eigenmodes.png"),f,px_per_unit=1.5);save(joinpath(out,"eigenmodes.pdf"),f)
+println("EXPORTED eigenmodes")

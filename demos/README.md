@@ -43,3 +43,7 @@ Download [Lambert](previews/lambert.html) or [Earth–Jupiter–Saturn](previews
 ## Current Part 3 exercise
 
 Notebook 11 exports `single_shooting_results.json`. Use `direct_single_shooting/render.jl` and `direct_single_shooting/build_html.py`. [Computed comparison](previews/single-shooting.html). Older demos are retained as historical materials and are not part of the current lecture.
+
+## Eigenvalues and orbital stability
+
+Notebook 12 exports `eigenmode_results.json`. Use `eigenmodes/render.jl` and `eigenmodes/build_html.py`. [Computed modes](previews/eigenmodes.html).

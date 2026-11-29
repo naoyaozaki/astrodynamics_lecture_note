@@ -18,6 +18,8 @@ Open a notebook in Google Colab with a Python 3 / CPU runtime. Each notebook is 
 
 - [11_direct_single_shooting](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/11_direct_single_shooting.ipynb)
 
+- [12_eigenvalues_stability](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/12_eigenvalues_stability.ipynb) — Part 2: oscillation, drift, and local stability.
+
 Closing exercises: Part 1 — 10_gravity_assist; Part 2 — 06_midcourse_correction; Part 3 — 11_direct_single_shooting (Earth–Mars two-burn optimization). Notebook 09 adds a Lambert transfer exercise. The GEO and dynamic-programming notebooks remain optional examples.
 
 ## 従来のノートブック
