@@ -17,7 +17,7 @@ Open a notebook in Google Colab with a Python 3 / CPU runtime. Each notebook is 
 - [09_lambert](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/09_lambert.ipynb)
 - [10_gravity_assist](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/10_gravity_assist.ipynb)
 
-Closing exercises: Part 1 — 10_gravity_assist; Part 2 — 06_midcourse_correction; Part 3 — 08_primer_vector. Notebook 09 adds a Lambert transfer exercise. The GEO and dynamic-programming notebooks remain optional examples.
+Closing exercises: Part 1 — 10_gravity_assist; Part 2 — 06_midcourse_correction; Part 3 — 08_primer_vector (Earth–Mars indirect shooting and primer diagnosis). Notebook 09 adds a Lambert transfer exercise. The GEO and dynamic-programming notebooks remain optional examples.
 
 ## 従来のノートブック
 
