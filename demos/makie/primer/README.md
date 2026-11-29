@@ -1,6 +1,6 @@
 # Primer-vector rendezvous: an indirect-method classroom implementation
 
-Notebook `08_primer_vector.ipynb` replaces the orbit-tour task at the end of Part 3. Slides 73–74 introduce the conditions, slide 75 embeds the Makie comparison, and slide 76 links to Colab. The former DP orbit-tour notebook 07 remains optional; DP/DDP lecture material is retained.
+Notebook `08_primer_vector.ipynb` replaces the orbit-tour task at the end of Part 3. Slides 75–76 introduce the conditions, slide 77 embeds the Makie comparison, and slide 78 links to Colab. The former DP orbit-tour notebook 07 remains optional; DP/DDP lecture material is retained.
 
 ## Mission and model
 
@@ -43,7 +43,7 @@ Predict whether two burns are sufficient. Inspect the primer. Run the indirect s
 
 ## Reproduce
 
-The notebook is self-contained and uses NumPy, SciPy and pandas. Default code cells reproduce the computation and show a bundled CairoMakie image and WGLMakie HTML; no Julia installation is needed for this basic comparison. If recomputed results differ from the bundled data, the prepared viewer is hidden. The optional Julia cell exports the current JSON using Julia 1.12.6 and the pinned environment. The HTML replays stored computed cases, not an in-browser solver.
+The notebooks perform calculations, checks and JSON export. Use the separate Julia renderer here for CairoMakie PNG/PDF and WGLMakie HTML. There are no encoded HTML payloads or iframe demos in the notebooks.
 
 To run the calculation script outside Jupyter:
 
@@ -56,6 +56,6 @@ Then render with `julia --project=. render.jl primer_results.json output`. For l
 
 ## Validation
 
-The notebook was run from a fresh local Python kernel. Checks include analytical STM versus matrix exponential, endpoint agreement with independent ODE integration, all burn-direction conditions, interior-time stationarity, continuous primer bound and a linear dual lower bound. Shorter/longer transfer and larger-separation variants were executed. CairoMakie output and offline HTML interaction were visually checked. Hosted Google Colab installation and iframe display have not been tested; download the HTML if inline display is unavailable.
+The notebook was run from a fresh local Python kernel. Checks include analytical STM versus matrix exponential, endpoint agreement with independent ODE integration, all burn-direction conditions, interior-time stationarity, continuous primer bound and a linear dual lower bound. Shorter/longer transfer and larger-separation variants were executed. CairoMakie output and offline HTML interaction were visually checked. HTML generation is now provided by the separate renderer. Hosted Colab execution is not claimed.
 
 Sources: [NASA, primer vector in linear relative-motion equations](https://ntrs.nasa.gov/citations/19800019595), [Prussing, primer-vector necessary conditions](https://prussing.ae.illinois.edu/ae508/lgp_chapter10.pdf), [WGLMakie export](https://docs.makie.org/stable/explanations/backends/wglmakie).

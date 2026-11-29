@@ -1,6 +1,6 @@
 # Mission-design exercises — option B
 
-**Current lecture:** Part 3 now closes with [primer-vector rendezvous](../primer/README.md), notebook 08. The orbit-tour exercise below is retained as an optional example; Parts 1 and 2 still use notebooks 05 and 06.
+**Current lecture:** Part 3 now closes with [primer-vector rendezvous](../primer/README.md), notebook 08. The orbit-tour exercise below is retained as an optional example; Part 1 uses notebook 10 and Part 2 uses notebook 06.
 
 Three self-contained English notebooks extend the original Hohmann, STM and DP examples. Each asks students to predict, calculate, inspect a trajectory and justify a design choice. The basic tasks fit the existing 8 / 12 / 10 minute closing slots; extensions are optional.
 
@@ -34,7 +34,7 @@ The tour's minimum-ΔV route is not its minimum-time route. Doubling the injecti
 
 ## Running and rebuilding
 
-The notebooks include computed outputs, prepared CairoMakie images, and compressed self-contained WGLMakie HTML. The basic task needs only Python/CPU and no Julia installation. The prepared viewer is displayed only when results match the bundled default cases; changed results must be re-exported. HTML sliders replay calculated cases, not an in-browser solver.
+The notebooks perform calculations, checks and JSON export. Use the separate Julia renderer here for CairoMakie PNG/PDF and WGLMakie HTML. There are no encoded HTML payloads or iframe demos in the notebooks.
 
 To regenerate locally, install NumPy, SciPy and pandas, then use Julia 1.12.6 and the pinned project:
 
@@ -50,6 +50,6 @@ For a long workstation job, launch the renderer inside a named GNU screen sessio
 
 All 20 default code cells in notebooks 05–07 were executed in fresh local Python kernels. Numerical checks include reference energy conservation, analytical apogee agreement, STM versus central finite differences, tighter state-only endpoint verification, zero-inclination behavior and DP versus exhaustive enumeration. The +2 m/s error and changed-tour-radius extensions were also run.
 
-The Julia renderer, PNG/PDF and offline HTML sliders were checked locally. Hosted Google Colab installation and iframe display have not been executed. If an iframe is blocked, download the prepared HTML; optional `RUN_MAKIE_EXPORT = True` installs Julia to render changed results. First setup can take several minutes and is outside the timed exercise.
+The separate Julia renderer and offline HTML have been checked locally. Notebook calculations and JSON export are tested separately from browser demonstrations.
 
 References: [SciPy integration](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html), [WGLMakie export](https://docs.makie.org/stable/explanations/backends/wglmakie).

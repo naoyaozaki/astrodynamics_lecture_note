@@ -39,23 +39,12 @@ Do not start a duplicate job while the same named session is running. To resume 
 
 ## Export changed results from Colab
 
-Each of the four classroom notebooks now ends with an optional Makie section:
+Run the notebook calculations and JSON export cell. Download the JSON and render it with the separate Julia programs in this directory. HTML generation, JavaScript, encoded HTML payloads, and iframe demos have been removed from all ten lecture notebooks.
 
-1. Run the calculation with your chosen inputs.
-2. Run the JSON export cell. It writes the current results and comparison cases.
-3. To generate HTML inside the notebook, set `RUN_MAKIE_EXPORT = True` and run the final cell. It installs Julia 1.12.6 and the pinned Makie environment, then writes HTML, PNG, and PDF to `makie_output/`.
-4. Download the HTML using Colab's Files sidebar. The notebook also attempts an embedded iframe preview.
-
-The first Julia setup and compilation take several minutes and require internet access. This optional step is disabled by default so **Run all** remains suitable for the short classroom exercises. The required Julia source and environment files are included in each notebook; no private-repository download or credential is needed. The export cell can also produce only JSON for local rendering.
-
-## Validation boundary
-
-The classroom computations, JSON export, Julia renderer, CairoMakie images, and offline browser interactions were checked locally. The optional Julia installation and iframe preview inside **hosted Google Colab have not been executed**. If Colab restricts the iframe preview, use the downloaded HTML. The static PDF is a fallback for browsers without WebGL.
-
-References: [WGLMakie export and recorded states](https://docs.makie.org/stable/explanations/backends/wglmakie), [JuliaPkg Python interface](https://github.com/JuliaPy/pyjuliapkg).
+The Python calculations and JSON exports are tested in local kernels. The separate Julia renderers and offline HTML are tested locally; hosted Google Colab execution is not claimed.
 
 ## Closing mission-design viewers
 
-The current closing slides embed `geo.html` (Part 1, 75), `midcourse.html` (Part 2, 59), and `primer.html` (Part 3, 75). These extend the original analytical, STM and DP examples. See [models, default answers, rebuilding and validation](missions/README.md).
+The closing slides use the midcourse and primer viewers. GEO and orbit-tour viewers are optional. These extend the original analytical, STM and DP examples. See [models, default answers, rebuilding and validation](missions/README.md).
 
 The current Part 3 closing viewer is primer-vector rendezvous. [Indirect-method model and verification](primer/README.md). The orbit-tour viewer remains available as an optional example.
