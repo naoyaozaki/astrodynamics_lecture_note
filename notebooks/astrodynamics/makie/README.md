@@ -1,6 +1,6 @@
 # Interactive Makie results
 
-These viewers use actual outputs of the Aizu classroom notebooks. **WGLMakie + Bonito** provide the interactive HTML; **CairoMakie** generates the PNG and PDF fallback from the same data and plotting function. GLMakie is not required, so no native graphics window or GPU runtime is needed.
+These viewers use actual outputs of the Astrodynamics classroom notebooks. **WGLMakie + Bonito** provide the interactive HTML; **CairoMakie** generates the PNG and PDF fallback from the same data and plotting function. GLMakie is not required, so no native graphics window or GPU runtime is needed.
 
 ## View
 
@@ -20,7 +20,7 @@ These are **stored computed cases**, not a solver running in JavaScript. To chan
 Use Julia 1.12.6 with the committed `Project.toml` and `Manifest.toml`, plus Python with the classroom requirements and `nbformat`:
 
 ```sh
-python export_results.py /path/to/notebooks/aizu2026 results.json
+python export_results.py /path/to/notebooks/astrodynamics results.json
 julia --project=. -e 'using Pkg; Pkg.instantiate()'
 julia --project=. render.jl results.json output
 ```
@@ -30,8 +30,8 @@ The Python exporter executes the original computation cells and preserves their 
 For long workstation builds, use a named GNU screen session and a log, for example:
 
 ```sh
-screen -dmS aizu-makie sh -c 'julia --project=. render.jl results.json output > render.log 2>&1'
-screen -r aizu-makie
+screen -dmS orbit-makie sh -c 'julia --project=. render.jl results.json output > render.log 2>&1'
+screen -r orbit-makie
 # Detach with Ctrl-A, then D. Inspect render.log for EXPORTED messages.
 ```
 

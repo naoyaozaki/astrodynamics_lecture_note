@@ -2,11 +2,22 @@
 
 Jupyter Notebook (Python)を用いて，宇宙軌道力学に関する実践的な内容をノートブックをまとめています．航空宇宙工学を専攻する学部生を対象としています．
 
-## 2026年12月2日 会津大学講義用（英語・Python 3）
+# Astrodynamics programming exercises
 
-[講義用Colab演習一覧](notebooks/aizu2026/README.md)に、既存コードを活用したホーマン遷移、軌道伝播、STM・軌道修正、およびDP経路問題の4本を用意しました。現行スライドの初期条件と数値に揃えており、各ノートからGoogle Colabで開けます。
+Open a notebook in Google Colab with a Python 3 / CPU runtime. Each notebook is self-contained.
 
-この講義用フォルダはPython 3 / CPUで動作し、以下の旧PyKEP向けrequirementsは不要です。[講義スライド・アウトライン](https://github.com/naoyaozaki/astrodynamics_lecture_textbook)も参照してください。
+- [01_hohmann](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/01_hohmann.ipynb)
+- [02_propagation](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/02_propagation.ipynb)
+- [03_stm_correction](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/03_stm_correction.ipynb)
+- [04_dynamic_programming](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/04_dynamic_programming.ipynb)
+- [05_geo_insertion](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/05_geo_insertion.ipynb)
+- [06_midcourse_correction](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/06_midcourse_correction.ipynb)
+- [07_orbit_tour](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/07_orbit_tour.ipynb)
+- [08_primer_vector](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/08_primer_vector.ipynb)
+- [09_lambert](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/09_lambert.ipynb)
+- [10_gravity_assist](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/10_gravity_assist.ipynb)
+
+Closing exercises: Part 1 — 10_gravity_assist; Part 2 — 06_midcourse_correction; Part 3 — 08_primer_vector. Notebook 09 adds a Lambert transfer exercise. The GEO and dynamic-programming notebooks remain optional examples.
 
 ## 従来のノートブック
 
