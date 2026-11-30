@@ -1,0 +1,6 @@
+from pathlib import Path
+import json,base64
+W=Path(__file__).resolve().parent;R=W.parents[1];D=json.loads((W/'result.json').read_text())
+images=['data:image/png;base64,'+base64.b64encode((W/f'figures/{n}.png').read_bytes()).decode() for n in ['transfer','capture']]
+html='''<!doctype html><html lang="en"><meta charset="utf-8"><title>Mars orbit insertion</title><style>body{margin:0;background:white;color:#303236;font:18px Helvetica,Arial}#controls{padding:8px 18px;display:flex;align-items:center;gap:18px}select{font:inherit;padding:5px;border:1px solid #80b7cd;border-radius:4px;background:#eff7fa}img{width:100%;height:410px;object-fit:contain}p{font-size:15px;margin:5px 18px}</style><div id="controls"><label>View <select id="view"><option>Transfer and propellant</option><option>Mars orbit insertion</option></select></label><span>Launch 2028 NOV 20 · 2000 kg after injection · Isp 320 s</span></div><img id="figure" alt="CairoMakie solution plot"><p>Numerically validated local solution. Sun-centered propagation + patched-conic capture; the capture plane is assumed targetable.</p><script>const images=IMAGES;function draw(){document.getElementById('figure').src=images[+document.getElementById('view').selectedIndex]}document.getElementById('view').onchange=draw;draw();</script></html>'''.replace('IMAGES',json.dumps(images))
+(W/'preview.html').write_text(html);

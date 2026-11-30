@@ -47,3 +47,7 @@ Notebook 11 exports `single_shooting_results.json`. Use `direct_single_shooting/
 ## Eigenvalues and orbital stability
 
 Notebook 12 exports `eigenmode_results.json`. Use `eigenmodes/render.jl` and `eigenmodes/build_html.py`. [Computed modes](previews/eigenmodes.html).
+
+## Mars orbit insertion (notebook 13)
+
+See [mars_orbit_insertion](mars_orbit_insertion/README.md). Run `python demos/mars_orbit_insertion/solve.py`, then render `result.json` with `render.jl` and build the separate HTML using `build_html.py`.
