@@ -1,0 +1,17 @@
+{
+  "final_semimajor_axis_km": 9375.999999984946,
+  "final_eccentricity": 2.6143531783915163e-12,
+  "final_plane_error_deg": 0.0,
+  "minimum_sampled_phobos_distance_km": 99.99952609841574,
+  "sample_count": 20002,
+  "orbit_inequalities": [
+    0.0,
+    0.5851517911705013,
+    7.923490553451984e-06,
+    -1.2967404927621828e-13
+  ],
+  "coorbit_distance_range_km": [
+    99.99952607319476,
+    99.99952667771389
+  ]
+}

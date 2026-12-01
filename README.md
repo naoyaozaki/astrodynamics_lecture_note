@@ -20,7 +20,7 @@ Open a notebook in Google Colab with a Python 3 / CPU runtime. Each notebook is 
 
 - [12_eigenvalues_stability](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/12_eigenvalues_stability.ipynb) — Part 2: oscillation, drift, and local stability.
 
-Closing exercises: Part 1 — 10_gravity_assist; Part 2 — 06_midcourse_correction; Part 3 — 11_direct_single_shooting (Earth–Mars two-burn optimization). Notebook 09 adds a Lambert transfer exercise. The GEO and dynamic-programming notebooks remain optional examples.
+Closing exercises: Part 1 — 10_gravity_assist; Part 2 — 06_midcourse_correction; Part 3 — 14_phobos_rendezvous (MMX-inspired Phobos co-orbit insertion). Notebook 09 adds a Lambert transfer exercise. The GEO and dynamic-programming notebooks remain optional examples.
 
 ## 従来のノートブック
 
@@ -62,3 +62,9 @@ N.A
 * 所属：JAXA宇宙科学研究所
 * E-mail：ozaki.naoya[at]jaxa.jp
  
+
+## MMX-inspired Phobos co-orbit insertion
+
+[Colab notebook 14](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/14_phobos_rendezvous.ipynb) is the current Part 3 closing exercise. [Model, result, and separate visualization code](demos/phobos_rendezvous/README.md). Notebook 13 remains an optional Mars-orbiter example.
+
+Final assignment: choose one closing exercise (10 gravity assist, 06 correction, or 14 Phobos rendezvous), change meaningful parameters, and propose a creative mission. Submit a runnable notebook and a short report containing the goal, changed conditions, trajectory plot, reference comparison, constraint checks, and limitations.

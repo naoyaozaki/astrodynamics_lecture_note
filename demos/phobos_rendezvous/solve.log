@@ -1,0 +1,39 @@
+Optimization terminated successfully    (Exit mode 0)
+            Current function value: 0.759868519239328
+            Iterations: 18
+            Function evaluations: 185
+            Gradient evaluations: 18
+{
+  "q": [
+    2.164886333100192,
+    0.000589427466303328,
+    -0.03867294588111878,
+    0.025637569821830977,
+    -0.0022473848691336065,
+    -0.36757166284774895,
+    -0.020602813766303605,
+    63.66863527988532,
+    67.44151504054793
+  ],
+  "burns_kms": [
+    0.7380169497569034,
+    0.09917498096450998,
+    0.7868433230932744
+  ],
+  "total_dv_kms": 1.6240352538146876,
+  "hours": 159.7696975841753,
+  "coast_hours": [
+    77.58604943555693,
+    82.18364814861839
+  ],
+  "position_error_km": 0.0005297300269760797,
+  "velocity_error_mps": 8.819020776110064e-05,
+  "phobos_distance_km": 99.9989963716288,
+  "rotating_relative_speed_mps": 3.2548414990039946e-05,
+  "final_mass_kg": 1201.5252263767404,
+  "minimum_radius_km": 3889.5,
+  "maximum_radius_km": 135579.9999718639,
+  "success": true,
+  "message": "Optimization terminated successfully",
+  "iterations": 18
+}
