@@ -68,3 +68,6 @@ N.A
 [Colab notebook 14](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/14_phobos_rendezvous.ipynb) is the current Part 3 closing exercise. [Model, result, and separate visualization code](demos/phobos_rendezvous/README.md). Notebook 13 remains an optional Mars-orbiter example.
 
 Final assignment: choose one closing exercise (10 gravity assist, 06 correction, or 14 Phobos rendezvous), change meaningful parameters, and propose a creative mission. Submit a runnable notebook and a short report containing the goal, changed conditions, trajectory plot, reference comparison, constraint checks, and limitations.
+
+## Earth–Mars transfer-only exercise
+[Colab 15](https://colab.research.google.com/github/naoyaozaki/astrodynamics_lecture_note/blob/main/notebooks/astrodynamics/15_earth_mars_transfer.ipynb) minimizes arrival excess speed with time/C3 bounds and ends at Mars encounter. It has no capture calculation. Final assignment choices are notebooks 10, 06, 14, or 15. [Model and reproduction](demos/earth_mars_transfer/README.md).

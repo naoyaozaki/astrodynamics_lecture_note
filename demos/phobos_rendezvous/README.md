@@ -27,3 +27,6 @@ Computed duration 159.7697 h; burns 738.017, 99.175, 786.843 m/s; total 1.624035
 Notebook `14_phobos_rendezvous.ipynb` exposes the same numerical functions and exports JSON only. It was executed top-to-bottom (13 cells). Rendering and HTML code remain separate. The same trajectory samples drive the animation's curve and marker.
 
 Long jobs: GNU screen sessions `aizu-phobos-compute`, `aizu-phobos-notebook`, `aizu-phobos-figures-final`. Reconnect with `screen -r NAME`, detach with Ctrl-a d; inspect preserved solve/notebook/render logs before resuming. Run from a completed saved result to render again without rerunning optimization.
+
+## Incoming hyperbola
+The figure and HTML now include the inbound two-body hyperbola from 60,000 km Mars-centered radius to MOI-1. It uses the same 2.6 km/s excess speed, 500 km periapsis altitude, and incoming-plane inclination as the optimized capture problem. Hyperbolic anomaly defines both position and time; the arrival position is continuous at MOI-1 and the velocity changes by the capture impulse. Negative event times precede MOI-1. The curve and animated marker use the same samples.

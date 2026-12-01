@@ -93,6 +93,17 @@ def solve():
       xyz_km=(states[:,:3]*L).tolist(),phobos_km=(pp[:,:3]*L).tolist(),relative_km=relative,
       burn_indices=[0,401,801],burn_vectors_kms=[((s.x[0]-vin/V)*tangent*V).tolist(),(s.x[1:4]*V).tolist(),(s.x[4:7]*V).tolist()])
 
+def add_incoming(result):
+    ah=MU/VINF**2
+    hmax=np.arccosh((60000/ah+1)/e_hyp)
+    H=np.linspace(-hmax,0,301)
+    t=np.sqrt(ah**3/MU)*(e_hyp*np.sinh(H)-H)
+    xx=ah*(e_hyp-np.cosh(H))
+    yy=ah*np.sqrt(e_hyp**2-1)*np.sinh(H)
+    xyz=np.column_stack([xx,yy*np.cos(inclination),yy*np.sin(inclination)])
+    result['incoming']=dict(times_hours=(t/3600).tolist(),xyz_km=xyz.tolist(),phobos_km=[(phobos(ti/TU)[:3]*L).tolist() for ti in t],vinf_kms=VINF)
+    return result
+
 def add_approach(result):
     q=np.array(result['optimized']['q']);a,b,xf=propagate(q,dense=True)
     tail=np.linspace(q[8]-600/TU,q[8],301);hold=np.linspace(0,2*np.pi,361)
@@ -106,7 +117,7 @@ def add_approach(result):
     result['approach']=dict(minutes_to_arrival=((t-q[7]-q[8])*TU/60).tolist(),relative_km=relative,burn_index=300)
     distances=np.linalg.norm(np.array(relative)[301:],axis=1)
     result['optimized']['coorbit_distance_range_km']=[float(min(distances)),float(max(distances))]
-    return result
+    return add_incoming(result)
 
 if __name__=='__main__':
     result=add_approach(solve());Path(__file__).with_name('result.json').write_text(json.dumps(result,indent=2))
